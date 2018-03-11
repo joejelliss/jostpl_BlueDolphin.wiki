@@ -1,3 +1,3 @@
 **CHANGELOG**
 
-- templateDetials.xml hinzugefügt (#47670d83a)
+- templateDetials.xml hinzugefügt (#)
