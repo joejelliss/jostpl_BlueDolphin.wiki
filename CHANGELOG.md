@@ -1,3 +1,3 @@
 **CHANGELOG**
 
-- templateDetials.xml hinzugefügt (#)
+- templateDetials.xml hinzugefügt (#ffd5401)
